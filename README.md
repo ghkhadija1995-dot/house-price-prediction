@@ -1,28 +1,44 @@
 # House Price Prediction 🏠
 
-مشروع تعلم آلة للتنبؤ بأسعار المنازل باستخدام Python وscikit-learn.
+A machine learning project that predicts house prices using Python and scikit-learn.
 
-## البيانات
-California Housing (20,640 منطقة سكنية، 8 مدخلات).
-> ملاحظة: البيانات من إحصاء 1990، والمشروع تعليمي.
+## Dataset
+California Housing: 20,640 districts, 8 input features.
 
-## الخطوات
-1. استكشاف البيانات وفحص القيم الناقصة
-2. تحليل الارتباط بين الأعمدة
-3. تقسيم البيانات (80% تدريب / 20% اختبار)
-4. تدريب نموذجين ومقارنتهما
-5. اختبار منطقية النموذج وحفظه
+> Note: the data is from the 1990 census. This is an educational project.
 
-## النتائج
-| النموذج | R2 | MAE |
+## Steps
+1. Explore the data and check for missing values
+2. Analyze correlations between features
+3. Split the data (80% training / 20% testing)
+4. Train and compare two models
+5. Sanity-check the model and save it
+
+## Results
+
+| Model | R2 | MAE |
 |---|---|---|
 | Linear Regression | 0.576 | 0.533 |
 | Random Forest | 0.805 | 0.328 |
 
-أهم عامل مؤثر في السعر: دخل سكان المنطقة (MedInc).
+The most influential feature is the median income of the district (`MedInc`).
 
-## التشغيل
-افتح الـ Notebook في Google Colab وشغّل الخلايا بالترتيب.
+## Future Improvements
+- Handle outliers (for example, very high values in `AveRooms` and `AveOccup`)
+- Try stronger models such as XGBoost
+- Apply the same pipeline to a local real estate dataset
 
-## الأدوات
+## How to run
+Open the notebook in Google Colab and run the cells in order.
+
+## Tools
 Python · pandas · scikit-learn · matplotlib · seaborn
+
+<div dir="rtl">
+
+## ملخص بالعربية
+
+مشروع تعليمي للتنبؤ بأسعار المنازل باستخدام Python وscikit-learn،
+قارنت فيه بين الانحدار الخطي والغابة العشوائية.
+
+</div>
