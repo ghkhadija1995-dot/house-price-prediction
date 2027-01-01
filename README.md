@@ -11,7 +11,7 @@ California Housing: 20,640 districts, 8 input features.
 1. Explore the data and check for missing values
 2. Analyze correlations between features
 3. Split the data (80% training / 20% testing)
-4. Train and compare two models
+4. Train two algorithms and compare the resulting models
 5. Sanity-check the model and save it
 
 ## Results
